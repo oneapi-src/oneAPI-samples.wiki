@@ -19,8 +19,7 @@ Other sample browsers may be added as part of future oneAPI releases.
 ## A Typical `sample.json` File
 
 See the examples provided in the
-[`sample.json` Summary Specification and Examples](./sample-json-specification).
-
+[`sample.json` Specification](./sample-json-specification.md).
 
 
 ## `sample.json` Attribute Details
