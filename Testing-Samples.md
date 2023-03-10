@@ -1,0 +1,1 @@
+Sample Testing status with public oneAPI release is available at : https://github.com/oneapi-src/oneAPI-samples/blob/gh-pages/README.md
