@@ -14,7 +14,7 @@ This is a list of reviewers that should be added to the pull request related to 
 | Tools              | IoTConnectionTools                                              | Mihai Tudor @propanu |
 | Tools              | VTuneProfiler                                                   | James Tullos @jtullos-intel, Kevin O'Leary  |
 | Libraries          | oneCCL, oneDNN, oneDAL, oneDPL, oneTBB                  | Jane Zhang |
-| Libraries          | oneMKL | Peter Caday @petercad  
+| Libraries          | oneMKL | Andrey Fedorov @andreyfe1, Andrey Stepin @zettai-reido
 | Libraries          | MPI                                                             | James Tullos @jtullos-intel |
 | Libraries          | oneVPL                                                          | Marc Valle @mav-intel |
 | Frameworks         | Pytorch, TensorFlow                                             | Preethi Venkatesh @Preethivenkatesh      |
