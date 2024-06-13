@@ -38,7 +38,7 @@ Short description.
 You will need to download and install the following toolkits, tools, and components to use the sample.
 <!-- Use numbered steps instead of subheadings -->
 
-**1. Get Intel® AI Tools**
+**1. Get AI Tools**
 
 Required AI Tools: < ><!-- List specific AI Tools that needs to be installed before running this sample --> 
 
