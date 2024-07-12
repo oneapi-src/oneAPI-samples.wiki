@@ -10,7 +10,7 @@ This is a list of reviewers that should be added to the pull request related to 
 | Direct Programming | Fortran                                                         | Paul Petersen @pmpeter1          |
 | Direct Programming | DPC++FPGA                                                       | Yohann Uguen  @yuguen-intel   |
 | Tools              | Advisor                                                         | James Tullos @jtullos-intel, Kevin O'Leary  |
-| Tools              | ApplicationDebugger                                             | Natalia Saiapova @nsaiapova|
+| Tools              | ApplicationDebugger                                             | Sergey Bobko |
 | Tools              | IoTConnectionTools                                              | Mihai Tudor @propanu |
 | Tools              | VTuneProfiler                                                   | James Tullos @jtullos-intel, Kevin O'Leary  |
 | Libraries          | oneCCL, oneDNN, oneDAL, oneDPL, oneTBB                  | Jane Zhang |
